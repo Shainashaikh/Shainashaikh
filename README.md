@@ -23,6 +23,7 @@ I'm passionate about network security, vulnerability assessment, and building pr
 ## 🚀 Featured Projects
 - 🔍 **[Port Scanner](https://github.com/Shainashaikh/port-scanner)** — TCP port scanner built with Python socket programming
 - 🎣 **[Phishing URL Detector](https://github.com/Shainashaikh/phishing-detector)** — ML-based phishing URL classifier (~92% accuracy, Random Forest)
+- 🤖 **[AI Security Log Analyzer](https://github.com/Shainashaikh/ai-log-analyzer)** — AI/LLM-powered tool that detects and triages suspicious log activity, generating SOC-style incident reports
 
 ## 💼 Experience
 **Cyber Security Analyst Intern** — Cybervault Securities Solutions Pvt. Ltd. (Aug 2025 – Feb 2026)
@@ -35,3 +36,5 @@ Monitored security events, assisted in vulnerability assessments, performed log 
 
 ---
 ⭐️ Open to Graduate Apprentice Trainee / SOC Analyst / Cyber Security Analyst roles
+
+
